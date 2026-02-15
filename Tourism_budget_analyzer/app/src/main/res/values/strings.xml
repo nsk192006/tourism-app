@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Tourism Budget Analyzer</string>
+    <string name="budget_hint">Total Budget (₹)</string>
+    <string name="travelers_hint">Number of Travelers</string>
+    <string name="duration_hint">Duration (Days)</string>
+    <string name="calculate_button">Calculate Plan</string>
+    <string name="recommendation_title">Recommended Trip</string>
+    <string name="actual_spending_hint">Enter Actual Spending (₹)</string>
+    <string name="update_spending">Update Spending</string>
+    <string name="remaining_budget">Remaining Budget: ₹%s</string>
+    <string name="total_cost">Total Estimated: ₹%s</string>
+</resources>
